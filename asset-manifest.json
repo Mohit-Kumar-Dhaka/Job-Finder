@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Job-Finder/static/css/main.226b78f1.css",
+    "main.js": "/Job-Finder/static/js/main.36f0bbf7.js",
+    "index.html": "/Job-Finder/index.html",
+    "main.226b78f1.css.map": "/Job-Finder/static/css/main.226b78f1.css.map",
+    "main.36f0bbf7.js.map": "/Job-Finder/static/js/main.36f0bbf7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.226b78f1.css",
+    "static/js/main.36f0bbf7.js"
+  ]
+}
